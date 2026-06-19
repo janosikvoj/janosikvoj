@@ -1,21 +1,27 @@
-import { BlogPosts } from 'app/components/posts'
+import { BlogPosts } from "app/components/posts";
 
 export default function Page() {
   return (
     <section>
-      <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
-        My Portfolio
-      </h1>
+      <hgroup className="mb-8">
+        <h1 className="text-2xl font-semibold tracking-tight">
+          MgA. Vojtěch Janošík
+        </h1>
+        <p className="text-neutral-600 dark:text-neutral-400">
+          Design Engineer
+        </p>
+      </hgroup>
       <p className="mb-4">
-        {`I'm a Vim enthusiast and tab advocate, finding unmatched efficiency in
-        Vim's keystroke commands and tabs' flexibility for personal viewing
-        preferences. This extends to my support for static typing, where its
-        early error detection ensures cleaner code, and my preference for dark
-        mode, which eases long coding sessions by reducing eye strain.`}
+        {`Jsem digitální designér a vývojář. Specializuji se na design engineering – disciplínu, která překonává propast mezi statickým vizuálem a technickou implementací. Baví mě tvořit interaktivní weby, které uživatelům dávají svobodu objevovat komplexní témata vlastním tempem. Pracuji s ekosystémem React, Next.js a Tailwind CSS.`}
       </p>
-      <div className="my-8">
+      <p className="mb-4">
+        Detailní portfolio právě připravuji. Do té doby si můžete prohlédnout
+        výběr mých školních projektů na Showcase, nebo mě pro rovnou kontaktovat
+        přes e-mail či Instagram.
+      </p>
+      {/*<div className="my-8">
         <BlogPosts />
-      </div>
+      </div>*/}
     </section>
-  )
+  );
 }
